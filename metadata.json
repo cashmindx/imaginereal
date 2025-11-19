@@ -1,0 +1,5 @@
+{
+  "name": "ImagineReal",
+  "description": "An application to generate 4K images and videos from text descriptions or uploaded media, empowering unrestricted creative expression.",
+  "requestFramePermissions": []
+}
